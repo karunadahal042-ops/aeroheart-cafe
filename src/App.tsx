@@ -5,6 +5,7 @@ import ReservationSystem from './components/ReservationSystem';
 import AtmosphereTracker from './components/AtmosphereTracker';
 import AviationMotion from './components/AviationMotion';
 import VibeMatcher from './components/VibeMatcher';
+import BottomBar from './components/BottomBar';
 import { MenuItem, TableType, Reservation } from './types';
 import { Plane, Compass, Heart, ArrowRight, ShieldCheck, Instagram, Twitter, Anchor, Wind, Sparkles } from 'lucide-react';
 
@@ -364,6 +365,14 @@ export default function App() {
           </span>
         </div>
       </footer>
+
+      {/* BOTTOM BAR INSTRUMENT PANEL */}
+      <BottomBar 
+        currentTab={currentTab}
+        setCurrentTab={setCurrentTab}
+        onOpenQuiz={() => setIsVibeOpen(true)}
+        activeReservationsCount={reservations.length}
+      />
 
       {/* VIBE MATCH PERSONALITY QUIZ MODAL */}
       {isVibeOpen && (
