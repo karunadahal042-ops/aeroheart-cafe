@@ -8,7 +8,7 @@ import VibeMatcher from './components/VibeMatcher';
 import { MenuItem, TableType, Reservation } from './types';
 import { Plane, Compass, Heart, ArrowRight, ShieldCheck, Instagram, Twitter, Anchor, Wind, Sparkles } from 'lucide-react';
 
-const heroBannerImage = "/src/assets/images/altitude_sky_deck_1780227379473.png";
+import heroBannerImage from './assets/images/altitude_sky_deck_1780227379473.png';
 
 export default function App() {
   const [currentTab, setCurrentTab] = useState<string>('home');
